@@ -71,7 +71,7 @@ const teamMembers: TeamMember[] = [
   },
   {
     id: 5,
-    name: 'Mohamed Ramadan',
+    name: 'Mohamed Abdelrahim',
     role: 'Chief technology officer, web manager',
     location: 'Egypt',
     image: '/images/team/geno.png',
