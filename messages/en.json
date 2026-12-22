@@ -1,0 +1,539 @@
+{
+  "brand": {
+    "name": "Ebhath"
+  },
+  "meta": {
+    "title": "Ebhath · Scientific research, in the language you think in",
+    "description": "Ebhath teaches students scientific research in their own language: a free Foundations Program, a Research Program with a mentor and a real project, and open courses."
+  },
+  "nav": {
+    "label": "Site pages",
+    "home": "Home",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content"
+  },
+  "cta": {
+    "apply": "Apply now",
+    "join": "Join Ebhath"
+  },
+  "hero": {
+    "title": "Learn research in the language you think in",
+    "cta": "See the programs",
+    "what": "Programs, mentors and open courses.",
+    "path": "From a question to a published paper",
+    "endTitle": "Your turn"
+  },
+  "stages": {
+    "before": "Before you write",
+    "parts": "The parts of a paper",
+    "citing": "Citing",
+    "integrity": "Integrity",
+    "sources": "Sources and reading",
+    "publishing": "Publishing and after"
+  },
+  "languages": {
+    "title": "Open courses",
+    "rows": [
+      {
+        "name": "Arabic",
+        "person": "founder",
+        "status": "Open now"
+      },
+      {
+        "name": "Filipino",
+        "person": "jake",
+        "status": "In preparation"
+      },
+      {
+        "name": "Swahili",
+        "person": "olive",
+        "status": "In preparation"
+      }
+    ]
+  },
+  "voices": {
+    "text": "I’ve been desperately needing you for two years!",
+    "by": "A student of the Arabic course"
+  },
+  "programs": {
+    "open": "Applications are open",
+    "closed": "Applications are closed for now",
+    "notify": "Tell me when it opens",
+    "foundations": {
+      "name": "Foundations Program",
+      "facts": [
+        "Free",
+        "In Arabic",
+        "No experience needed"
+      ],
+      "subject": "Tell me when the Foundations Program opens"
+    },
+    "research": {
+      "name": "Research Program",
+      "facts": [
+        "A mentor",
+        "A real project",
+        "Arabic and English"
+      ],
+      "subject": "Tell me when the Ebhath Research Program opens"
+    }
+  },
+  "footer": {
+    "donate": "Donate",
+    "legal": "Ebhath is a fiscally sponsored 501(c)(3) nonprofit.",
+    "rights": "© {year} Ebhath"
+  },
+  "lesson": {
+    "in": "Courses",
+    "play": "Watch the lesson",
+    "onYoutube": "Open on YouTube",
+    "next": "Next"
+  },
+  "pages": {
+    "courses": {
+      "nav": "Courses",
+      "meta": {
+        "title": "Free research course in Arabic · Ebhath",
+        "description": "What Ebhath’s free course teaches: the question, each section of a paper, citation styles, judging sources and publishing. In Arabic, with Filipino and Swahili in preparation."
+      },
+      "title": "Everything between a question and a paper",
+      "what": "Free and open, in Arabic."
+    },
+    "programs": {
+      "nav": "Programs",
+      "meta": {
+        "title": "Ebhath’s programs: Foundations and Research",
+        "description": "The free Foundations Program for students who have never written a study, and the Ebhath Research Program, working with a mentor on a real project."
+      },
+      "title": "Two programs, one path into research"
+    },
+    "about": {
+      "nav": "About",
+      "meta": {
+        "title": "About Ebhath: why research in your own language",
+        "description": "The story of Ebhath, the nonprofit that started in 2023 to teach students scientific research in their own languages."
+      },
+      "title": "We began because the material was never written for us",
+      "body": "Ebhath is a nonprofit from Egypt. We teach scientific research to students in the languages they already think in."
+    },
+    "team": {
+      "nav": "Team",
+      "meta": {
+        "title": "The Ebhath team",
+        "description": "The teachers and team behind Ebhath in Egypt, the Philippines and Tanzania."
+      },
+      "title": "The team",
+      "run": "Everyone at Ebhath",
+      "profile": "{name} on LinkedIn",
+      "join": "And you?",
+      "joinCta": "Teach with us",
+      "joinSubject": "I want to teach in my language"
+    },
+    "contact": {
+      "nav": "Contact",
+      "meta": {
+        "title": "Contact Ebhath",
+        "description": "Ebhath’s email, phone and social accounts."
+      },
+      "title": "Write to us",
+      "reasons": [
+        {
+          "label": "When the next program opens",
+          "subject": "Tell me when applications open"
+        },
+        {
+          "label": "I want to teach or mentor",
+          "subject": "I want to teach or mentor with Ebhath"
+        },
+        {
+          "label": "A question about the course",
+          "subject": "A question about the Arabic course"
+        },
+        {
+          "label": "Partnership or support",
+          "subject": "Partnership with Ebhath"
+        }
+      ],
+      "email": "Email",
+      "phone": "Phone",
+      "follow": "Follow us",
+      "place": "Based in",
+      "placeText": "Giza, Egypt"
+    },
+    "apply": {
+      "nav": "Apply",
+      "meta": {
+        "title": "Join Ebhath",
+        "description": "Join Ebhath as a student or as a mentor."
+      },
+      "title": "Join Ebhath"
+    }
+  },
+  "notFound": {
+    "title": "This page isn’t in the paper",
+    "cta": "Open the course"
+  },
+  "people": {
+    "founder": {
+      "name": "Mohamed Moussa",
+      "role": "Founder, teaches the Arabic course"
+    },
+    "jake": {
+      "name": "Jake Yap",
+      "role": "Teaches the Filipino course"
+    },
+    "olive": {
+      "name": "Olive Stanley",
+      "role": "Teaches the Swahili course"
+    },
+    "dahman": {
+      "name": "Mohammed Dahman",
+      "role": "Program director"
+    },
+    "abdelaziz": {
+      "name": "Abdelaziz Ahmed",
+      "role": "Chief operating officer"
+    },
+    "emam": {
+      "name": "Omar Emam",
+      "role": "Chief operating and product officer"
+    },
+    "negm": {
+      "name": "Omar Negm",
+      "role": "Chief media officer"
+    },
+    "abdelrahim": {
+      "name": "Mohamed Abdelrahim",
+      "role": "Chief technology officer"
+    },
+    "atia": {
+      "name": "Abdelrahman Atia",
+      "role": "Tech director"
+    },
+    "talaat": {
+      "name": "Mohamed Talaat",
+      "role": "Web developer"
+    }
+  },
+  "lessons": {
+    "introduction-to-the-course": {
+      "short": "Start here",
+      "title": "Start here: what you will learn and why",
+      "summary": "Meet the course and its teacher, and see what you will have by the end. If this is the first you have heard of scientific research, start here.",
+      "points": [
+        "What the course covers",
+        "Who it is for, and why it asks for no experience",
+        "How to get more out of it"
+      ]
+    },
+    "scientific-method": {
+      "short": "Scientific method",
+      "title": "What is the scientific method, and why it matters",
+      "summary": "What scientific research actually is, how it changes the world around us, and the steps any study follows.",
+      "points": [
+        "What scientific research means and what it does",
+        "The steps of the scientific method in order",
+        "Why sharing and publishing is part of the research itself"
+      ]
+    },
+    "types-of-research": {
+      "short": "Types of research",
+      "title": "Types of research: primary, secondary, experimental, analytical",
+      "summary": "The difference between collecting your own data and building on someone else’s, with everyday examples of each.",
+      "points": [
+        "Primary and secondary research, and what marks each",
+        "Experimental and analytical research",
+        "Examples that help you choose the right type"
+      ]
+    },
+    "research-question": {
+      "short": "Research question",
+      "title": "How to write a good research question and test it",
+      "summary": "Everything after it rests on the question. Step by step from topic to title and question, then how to test its strength.",
+      "points": [
+        "Why the question is the heart of a study",
+        "Writing the title and question step by step",
+        "Checking it against the FINER and SMART criteria"
+      ]
+    },
+    "outline": {
+      "short": "Outline",
+      "title": "How to outline a paper before you write it",
+      "summary": "An outline puts your ideas in order before the first paragraph and saves you rewriting later.",
+      "points": [
+        "Why you need an outline first",
+        "Practical methods and formats",
+        "Detailed examples of paper outlines"
+      ]
+    },
+    "abstract": {
+      "short": "Abstract",
+      "title": "How to write an abstract",
+      "summary": "The first thing read in your paper, and sometimes the only thing. What goes in and what stays out.",
+      "points": [
+        "What the abstract is for",
+        "Its essential parts",
+        "The details that make it work"
+      ]
+    },
+    "introduction": {
+      "short": "Introduction",
+      "title": "How to write the introduction",
+      "summary": "How to take a reader from the big picture to your question without losing them on the way.",
+      "points": [
+        "What the introduction is for",
+        "Its essential parts",
+        "The details that make it work"
+      ]
+    },
+    "literature-review": {
+      "short": "Literature review",
+      "title": "How to write a literature review",
+      "summary": "How to present what others have written on your topic so that it serves your own question.",
+      "points": [
+        "What the review is for",
+        "Its essential parts",
+        "The details that make it work"
+      ]
+    },
+    "methods": {
+      "short": "Methods",
+      "title": "How to write the methods section",
+      "summary": "The section that lets someone else repeat your study and check what you found.",
+      "points": [
+        "What the methods section is for",
+        "Its essential parts",
+        "The details that make it work"
+      ]
+    },
+    "results": {
+      "short": "Results",
+      "title": "How to write the results section",
+      "summary": "How to show what you found clearly, and leave the interpretation for its own place.",
+      "points": [
+        "What the results section is for",
+        "Its essential parts",
+        "The details that make it work"
+      ]
+    },
+    "discussion": {
+      "short": "Discussion",
+      "title": "How to write the discussion",
+      "summary": "Where you explain what your results mean and tie them to your question and to what others have said.",
+      "points": [
+        "What the discussion is for",
+        "Its essential parts",
+        "The details that make it work"
+      ]
+    },
+    "conclusion": {
+      "short": "Conclusion",
+      "title": "How to write the conclusion",
+      "summary": "The last thing a reader keeps. It is short and has one specific job.",
+      "points": [
+        "What the conclusion is for",
+        "Its essential parts",
+        "The details that make it work"
+      ]
+    },
+    "acknowledgements": {
+      "short": "Acknowledgements",
+      "title": "How to write the acknowledgements",
+      "summary": "Who to thank in your paper, how, and why they get a section of their own.",
+      "points": [
+        "What the acknowledgements are for",
+        "Their essential parts",
+        "The details that keep them in place"
+      ]
+    },
+    "citations": {
+      "short": "Citations",
+      "title": "What citations are, and when you need one",
+      "summary": "A citation protects other people’s work and gives weight to yours, whichever style you write it in.",
+      "points": [
+        "Why citing is an ethical matter before a formal one",
+        "How to cite correctly",
+        "How it connects to plagiarism and paraphrasing"
+      ]
+    },
+    "apa": {
+      "short": "APA style",
+      "title": "APA citation style, explained in Arabic",
+      "summary": "APA style: how to write a citation and format it by the guidelines.",
+      "points": [
+        "Writing a citation in APA",
+        "Formatting it by the style’s guidelines"
+      ]
+    },
+    "mla": {
+      "short": "MLA style",
+      "title": "MLA citation style, explained in Arabic",
+      "summary": "MLA style: how to write a citation and format it by the guidelines.",
+      "points": [
+        "Writing a citation in MLA",
+        "Formatting it by the style’s guidelines"
+      ]
+    },
+    "ama": {
+      "short": "AMA style",
+      "title": "AMA citation style, explained in Arabic",
+      "summary": "AMA style: how to write a citation and format it by the guidelines.",
+      "points": [
+        "Writing a citation in AMA",
+        "Formatting it by the style’s guidelines"
+      ]
+    },
+    "vancouver": {
+      "short": "Vancouver style",
+      "title": "Vancouver citation style, explained in Arabic",
+      "summary": "Vancouver style: how to write a citation and format it by the guidelines.",
+      "points": [
+        "Writing a citation in Vancouver",
+        "Formatting it by the style’s guidelines"
+      ]
+    },
+    "plagiarism": {
+      "short": "Plagiarism",
+      "title": "What plagiarism is and how to avoid it",
+      "summary": "It can happen without meaning to. How to tell what needs a citation from what is common knowledge.",
+      "points": [
+        "What plagiarism is and what it costs",
+        "Common knowledge and what needs a citation",
+        "Practical ways to avoid it"
+      ]
+    },
+    "paraphrasing": {
+      "short": "Paraphrasing",
+      "title": "How to paraphrase properly",
+      "summary": "Swapping two words is not enough. Several ways to paraphrase, with an example of each.",
+      "points": [
+        "Why paraphrase at all",
+        "Several methods with detailed examples",
+        "How it relates to plagiarism"
+      ]
+    },
+    "bias": {
+      "short": "Bias",
+      "title": "Bias in research and how to reduce it",
+      "summary": "How bias slips into a study, and what researchers do to keep it out.",
+      "points": [
+        "What bias does to a study",
+        "Blinding and randomisation",
+        "Handling it in primary and secondary research"
+      ]
+    },
+    "finding-sources": {
+      "short": "Finding sources",
+      "title": "Where to find scientific sources and how to judge them",
+      "summary": "The kinds of source there are, how far to rely on each, and where to look.",
+      "points": [
+        "Kinds of source and how much weight each deserves",
+        "Ways to find them",
+        "Telling a reliable source from the rest"
+      ]
+    },
+    "craap-test": {
+      "short": "CRAAP test",
+      "title": "Judging a source with the CRAAP test",
+      "summary": "A simple set of questions to put to any source before you trust it, whether a journal, a book or something else.",
+      "points": [
+        "What the CRAAP test is made of",
+        "Applying it step by step to different sources",
+        "Worked examples"
+      ]
+    },
+    "reading-papers": {
+      "short": "Reading papers",
+      "title": "How to read a research paper quickly and understand it",
+      "summary": "A paper isn’t read from the first line to the last. Practical ways to get what matters out of it in less time.",
+      "points": [
+        "Why every researcher needs this skill",
+        "Reading fast and still understanding",
+        "Pulling the key information out of a complex paper"
+      ]
+    },
+    "publishing": {
+      "short": "Publishing",
+      "title": "How to publish your study: journals and conferences",
+      "summary": "What happens after you finish writing: the kinds of journal and conference, and how to submit to them.",
+      "points": [
+        "Why journals and conferences matter",
+        "The kinds there are and how they differ",
+        "Submission formats and steps"
+      ]
+    },
+    "high-school-journals": {
+      "short": "High-school journals",
+      "title": "Journals that publish high-school students",
+      "summary": "Journals created for high-school students, and what they ask for.",
+      "points": [
+        "The best-known journals for high-school students",
+        "What each one looks for",
+        "What a young researcher should know before submitting"
+      ]
+    },
+    "programs-and-competitions": {
+      "short": "Competitions",
+      "title": "Research programs and competitions for high-school students",
+      "summary": "Programs such as Pioneer, Lumiere and Polygence, competitions such as ISEF, and advice from young people who took part.",
+      "points": [
+        "The best-known research programs for young people",
+        "Competitions open to high-school students",
+        "Advice from people who finished or won them"
+      ]
+    },
+    "tools-and-ai": {
+      "short": "Tools and AI",
+      "title": "Tools that save a researcher time, and using AI responsibly",
+      "summary": "Tools for repetitive work, and how to use AI in research without harming your study.",
+      "points": [
+        "Modern tools for routine tasks",
+        "AI for reviewing and understanding literature",
+        "The limits of responsible use"
+      ]
+    },
+    "closing": {
+      "short": "What comes next",
+      "title": "What comes next",
+      "summary": "The end of the course, and what Ebhath plans after it.",
+      "points": [
+        "Closing the course",
+        "Future plans"
+      ]
+    }
+  },
+  "path": {
+    "before": "Ask",
+    "parts": "Write",
+    "citing": "Cite",
+    "integrity": "Stay honest",
+    "sources": "Verify",
+    "publishing": "Publish"
+  },
+  "fields": {
+    "title": "Pick your field",
+    "names": {
+      "biology": "Biology",
+      "physics": "Physics",
+      "mathematics": "Mathematics",
+      "engineering": "Engineering",
+      "computer-science": "Computer science",
+      "chemistry": "Chemistry",
+      "environmental-science": "Environmental science",
+      "social-sciences": "Social sciences",
+      "business": "Business"
+    }
+  },
+  "join": {
+    "student": {
+      "title": "Join as a student",
+      "note": "We’ll write when applications open"
+    },
+    "mentor": {
+      "title": "Join as a mentor",
+      "note": "Teach research in your language",
+      "subject": "I want to mentor with Ebhath"
+    }
+  }
+}
