@@ -1,35 +1,20 @@
 {
-  "name": "Ebhath - Scientific Research Education",
+  "name": "Ebhath",
   "short_name": "Ebhath",
-  "description": "Ebhath is a nonprofit dedicated to closing the educational gap in scientific research resources by offering courses in underrepresented languages.",
+  "description": "Ebhath teaches students scientific research in their own language: a free Foundations Program, a Research Program with a mentor and a real project, and open courses.",
+  "lang": "en",
   "start_url": "/",
-  "display": "standalone",
-  "background_color": "#0F172A",
-  "theme_color": "#3B82F6",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#226DED",
   "icons": [
     {
-      "src": "/img/Ebhath_logo/Ebhath_Official_Logo-08.png",
-      "sizes": "16x16",
-      "type": "image/png"
-    },
-    {
-      "src": "/img/Ebhath_logo/Ebhath_Official_Logo-08.png",
-      "sizes": "32x32",
-      "type": "image/png"
-    },
-    {
-      "src": "/img/Ebhath_logo/Ebhath_Official_Logo-08.png",
-      "sizes": "48x48",
-      "type": "image/png"
-    },
-    {
-      "src": "/img/Ebhath_logo/Ebhath_Official_Logo-08.png",
+      "src": "/icon-192.png",
       "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any maskable"
+      "type": "image/png"
     },
     {
-      "src": "/img/Ebhath_logo/Ebhath_Official_Logo-08.png",
+      "src": "/icon-512.png",
       "sizes": "512x512",
       "type": "image/png"
     }

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/research-programs",
+      "destination": "/programs",
+      "permanent": true
+    },
+    {
+      "source": "/testimonials",
+      "destination": "/about#voices",
+      "permanent": true
+    }
+  ]
+}

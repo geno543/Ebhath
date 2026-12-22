@@ -38,3 +38,10 @@ next-env.d.ts
 
 # OS
 Thumbs.db
+
+# screenshots of the checks
+.snaps/
+
+# rendered frames and textures (3d/ holds the scripts that make them)
+3d/out/
+3d/tex/
